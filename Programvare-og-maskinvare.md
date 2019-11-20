@@ -4,6 +4,7 @@ Programvare:
 * **Nginx** eller **Apache** webserver
 * **PHP** versjon ≥ **7.1.3**
 * **MySQL** DBMS
+* Arduino IDE
 
 Maskinvare:
 * Arduino Uno WiFi Rev2
