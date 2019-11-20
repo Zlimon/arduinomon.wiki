@@ -1,6 +1,7 @@
+# Velkommen til Arduinomon Wiki
 ![](https://thecareersuccessdoctor.com/wp-content/uploads/2014/04/Pokemon-gotta-catch-em-all-1024x640.jpg)
 
-# Om Pokémon
+## Om Pokémon
 Målet med dette prosjektet er å lage en funksjonell Pokéball. Kort fortalt er Pokémon et registrert varemerke hos det japanske selskapet The Pokémon Company, som er eid av blant annet Nintendo, ett av verdens største videospill selskaper. Pokémon ble først lansert på slutten av 90-tallet som et videospill, og senere ble det laget en tegneserie adapsjon basert på spillene. Selve konseptet bak Pokémon er at det handler om levende, [antropomorfe](https://snl.no/antropomorf) skapninger med bedre selvinnsikt og mer intelligens enn vanlig dyr vi kjenner til. Det er for øyeblikket over 700 forskjellige Pokémon, og kort fortalt er målet å kunne fange (alle) disse via en Pokéball.
 
 ## Inspirasjon
