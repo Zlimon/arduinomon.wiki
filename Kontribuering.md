@@ -42,7 +42,7 @@ Hvis du vil jobbe med en issue, tilordner du deg issuet slik at vi vet hva du jo
 
 Når du bidrar med kode, send inn en pull request. Hvis du ikke er kjent med det, kan du lese om hvordan du gjør det her: https://help.github.com/no/articles/creating-a-pull-request
 
-** Kodekonvensjoner **
+**Kodekonvensjoner**
 
 Det er noen konvensjoner du må følge for å sikre konsistens når du skriver kode for Arduinomon:
 * Bruk "tabs" med fire innrykk
