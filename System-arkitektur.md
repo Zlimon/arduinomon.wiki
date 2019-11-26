@@ -9,7 +9,8 @@ Slik arkitekturen bak Arduinomon er satt opp, så har vi fem agenter som kommuni
      * `capture_rate` - Dette nummeret definerer hvor sannsynlig det er for at du klarer å fange en Pokémon. Nummeret skalerer mellom 1-255, der hvor en capture rate på 255 er 100% sjanse for å bli fanget. Arduino'en bruker denne verdien for å kalkulere om du klarer å fange en Pokémon etter et kast. Dersom forsøket på å fange en Pokémon er gyldig, vil Arduino'en lagre identifikatoren til Pokémon'en i databasen, og spilleren har klart å fange en Pokémon!
 4. **PokéAPI**: Ett RESTful API som inneholder absolutt all data om hver enkelte Pokémon. Vårt lokale API henter data fra ulike API aksesspunkter, og komprimerer dette i ett enkelt API for Arduino'en å bruke.
 5. **Lokal database**: Her lagres hvert vellykkede Pokémon fangst. Vi har for øyeblikket en tabell med tre attributer:
-     catches:
+     
+     _catches:_
      * `id` - Primærnøkkelen.
      * `pokemon_id` - Dette er den fangede Pokémon'en sin unike identifikator.
      * `catch_date` - Dato for når spilleren fanget Pokémon.
