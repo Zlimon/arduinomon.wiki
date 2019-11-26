@@ -11,14 +11,14 @@ Det letteste er å bruke Git for å klone hele kildekoden. Da får du koden for 
 git clone https://github.com/Zlimon/Arduinomon/.git .
 ```
 
-Hvis du ikke allerede har installert Arduino IDE, [last det ned](https://www.arduino.cc/en/Main/Software) og installer. Dette trengs for de neste stegene, og for å kompilere og flashe koden til Arduinoen.
+Hvis du ikke allerede har installert Arduino IDE, [last det ned](https://www.arduino.cc/en/Main/Software) og installer. Dette trengs for de neste stegene, og for å kompilere og flashe koden til Arduino'en.
 
 # 3. Fyll ut parametrene i secret.h filen
-Åpne `secret.h` i Arduino IDE. Her fyller du inn SSID og passord til WiFi nettverket du ønsker Arduino'en skal tilkoble seg til, samt IP adresse til database server, brukernavn og passord for en bruker med tilgang til database server.
+Åpne `secret.h` i Arduino IDE. Her fyller du inn SSID og passord til WiFi nettverket du ønsker Arduino'en skal tilkoble seg til, samt IP adresse til database server, brukernavn og passord for en bruker med tilgang til database server. Det må også skrives inn domenet eller IP til der du hoster det lokale API'et.
 
 **ECC608 støtter kun WPA eller WPA2 kryptering.**
 
-**`SECRET_IP` parameteren må skille hver oktett i IP'en med ett komma, ikke punktum. Eksempel: 192,168,1,10**
+**`SECRET_IP` parameteret må skille hver oktett i IP'en med ett komma, ikke punktum. Eksempel: 192,168,1,10**
 
 _secret.h:_
 
