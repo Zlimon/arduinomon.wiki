@@ -23,7 +23,3 @@ I et teoretisk case der vi har lansert et produkt basert på hva vi viser fram i
 ![](https://lh5.googleusercontent.com/xXpGo5BVqFO0dg28rnpAGt_rq_xKuktYFLNDkXTmMpxDJpDQXR7ayCWP87iOENawWNGP-pQ_LT-EEZWQFlicArx47CPoGh421UxRKifZ2PzN_oEg2LpSkq6X6WY_L5x52tVZ1eWI)
 
 Om vi sletter det etter = tegnet, og skriver:  “DROP DATABASE arduinomon”; så har vi da slettet databasen, i hvert fall inntil den blir gjenopprettet.
-
-**Annen sikkerhet**
-
-Et annet punkt under sikkerhet som kom opp var spillavhengighet. Et tiltak vi har gjort som var hovedsakelig for testing, var å ha en ti sekunders pause mellom hver pokemon som kunne genereres. Dette tiltaket hadde også egenskapen til å begrense hvor mye tid man kan bruke på å fange Pokemon med Arduinomon i løpet av en dag. Samtidig så oppnår det ikke nødvendigvis at noen spiller mindre, men heller at de får oppnådd mindre i løpet av tiden de spiller. Et energisystem kunne vært passende, der man beholdt fordelen av å at spilleren kan oppnå framgang over kort tid, men at mye spilling over lengre tid har avtagende resultater. Dermed kan man fange Pokemon mens man sitter på bussen, men har mindre motiv til å gjøre det samme mens man sitter i klasserommet.
