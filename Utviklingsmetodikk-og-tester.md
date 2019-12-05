@@ -1,6 +1,7 @@
 Vi startet med å analysere hva vi selv trengte å anskaffe for å gjennomføre prosjektet, som var en Arduino Uno Wifi-rev2, kombinert med en database og en webserver for et lokalt API. APIet og databasen ble “hostet” av et av våre gruppemedlemmer. Nøkkelen til prosjektet var da selve pokeAPI som har en omfattende database om Pokemon og alt innenfor verdenen til Pokemon, og var nødvendig for all informasjon om selve Pokemonen som Arduinoen skal generere. Selve kodeutviklingen ble gjort ved hjelp av et eget open-source IDE laget for Arduino som er basert på C og C++.!
 
 For å gjennomføre dette prosjektet så fulgte vi i hovedsak utviklingsmetoden “test driven development”. Dette var den mest passende utviklingsmetoden for prosjektet vårt på grunn av at prosjektet vårt var klart definert med åpenbare ledd som kunne testes separert fra hverandre. En annen grunn til å bruke denne utviklingsmetoden er at all koden som er skrevet kjører fra en og samme fil, og er skrevet av en person. Det er da en fordel å følge en forholdsvis enkel utviklingsmetode som tar ett skritt av gangen. ![](https://miro.medium.com/max/384/1*ieVWcSsJmeBbZFo6a_dL5g.png)
+
 Vi tok også i bruk metoden “pair programming” som er en utviklingsmetode der to utviklere arbeider på samme kode samtidig ved at man har en utvikler som aktivt ser gjennom koden mens den blir skrevet for å assistere utviklingen, mens den andre utvikleren skriver koden. Utviklerne bytter på rollene som det passer dem.
 
 Tester
