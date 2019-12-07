@@ -1,5 +1,7 @@
 **Teknisk sikkerhet**
 
+***
+
 I dette prosjektet eksisterer det tre forskjellige ledd i sikkerheten som kan potensielt utnyttes til et eller annet formål. Vi går igjennom mulige angrepsmåter her. 
 
 * Wi-fi sniffing
