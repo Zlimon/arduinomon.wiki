@@ -34,8 +34,9 @@ På Strømne skole i Krstiandsand har 5. klassingene tatt i bruk Pokémon Go i u
 Noe ekstra som vi tenkte kunne være nyttig for prosjektet var å finne spesifikk data om spillet og brukerne. Her har vi tatt for oss data fra [Game Franchise Consumer Insights](https://newzoo.com/solutions/standard/consumer-insights/game-brand-tracker/). 
 Mer spesifikk så ville vi finne ut hva Pokemon Go spillere liker mest med spillet. 
 
-Det mest interessante faktumet om Pokemon Go- spillerbasen er at det ser ut til å være et bredt tradisjonelt spillpublikum. Vi så på hvilke spillere som spiller mest Pokemon Go, og resultatene var ganske overraskende (se på statistikken). Vi kan se bort fra at den Pokemon Go har blitt sammenliknet med andre spill og bare fokusere på Pokemon.   Mens det mest populære aspektet ved Pokemon GO var hvor enkelt det var å spille spillet(31%), var de andre mest likte funksjonene muligheten til å streife rundt og utforske (25%) og konkurranseevnen spillet har (20%).
 
+
+Det mest interessante faktumet om Pokemon Go- spillerbasen er at det er et bredt tradisjonelt spillpublikum. Vi så på hvilke spillere som spiller mest Pokemon Go, og resultatene var ganske overraskende (se på statistikken). I denne statisktikken har Pokemon blitt sammenliknet med andre spill. Mens det mest populære aspektet ved Pokemon GO var hvor enkelt det var å spille spillet(31%), var de andre mest likte funksjonene muligheten til å streife rundt og utforske (25%) og konkurranseevnen spillet har (20%) var ganske midt i mellom. Utifra denne statisktikken kan vi for eksempel bruke hva spillerne liker mest med Pokemon Go og komme med nye ideer. Det er selfølgelig spart til framtidg innovsjon av spillet og ikke noe vi fokuserer på. 
 
 ![Funn av data](https://github.com/Zlimon/Arduinomon/blob/master/naw.png)
 
