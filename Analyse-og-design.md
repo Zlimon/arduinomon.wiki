@@ -22,7 +22,11 @@ For å vise hvordan brukeren vil interagere med ulike lag i implementasjonen har
 
 Sett fra brukerens perspektiv, hvordan brukeren forholder seg til Arduino og resultater på web applikasjonen. 
 
+![](https://i.imgur.com/xt1TtFr.png)
+
 Sett fra systemets perspektiv, hvordan de forskjellige komponentene samarbeider.
+
+![](https://i.imgur.com/fL2CQzL.png)
 
 ### Bruker finner hva slags Pokémon er fanget
 
