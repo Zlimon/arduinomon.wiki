@@ -32,7 +32,12 @@ Sett fra systemets perspektiv, hvordan de forskjellige komponentene samarbeider.
 
 Sett fra brukerens perspektiv så bruker brukeren webapplikasjon til å se på resultatet.
 
+![](https://github.com/Zlimon/Arduinomon/blob/master/Skjermbilde%20oppdatert.png)
+
+
 Sett fra systemets perspektiv, ved hjelp av wifi på arduinoen så kan man få sendt data til databasen for så og oppdatere webapplikasjonen. 
+
+![](https://github.com/Zlimon/Arduinomon/blob/master/Skjermbilde%20nys.png)
 
 ## Brukerhistorier 
 
