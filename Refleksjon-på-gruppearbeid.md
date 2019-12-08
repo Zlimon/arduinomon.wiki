@@ -6,8 +6,14 @@ Vi burde også brukt mer tid på å samkjøre når forskjellige arbeidsoppgaver 
 
 Etter refleksjoner har vi også fått en bedre forståelse for den analytiske delen av et prosjekt. Vi har funnet forbedringspunkter for vår egen del, og har begynt å innse viktigheten med analyse, spesielt modellering av oppgaver. 
 
-Når det kommer til hvordan gruppen har sammarbeidet til helhet så synes vi at vi har gjort en relativt bra jobb. Vi har kanskje ikke hatt alt av komponenter tilgjengelig (3D printer) men vi fikk til det som var målet med opppgaven. 
-Studentene i gruppen har hatt og fortsatt har andre fag vi har jobbet med. Selv om det har vært mye stress med andre fag så har vi alltid prøvd å finne tid til å jobbe med dette faget. Hvis noen ikke kunne møte opp på forelesningene så prøvde vi altid å møte etter forelesninen eller dager som passet oss alle i gruppa. Kommunikasjonen har for det meste vært gjennom Facebook messenger og Discord party chat. Alt i alt så synes vi dette faget har vært veldig spennende og vi er fornøyd med det vi har oppnådd.
+Når det kommer til hvordan gruppen har sammarbeidet til helhet så synes vi at vi har gjort en relativt bra jobb. Vi har kanskje ikke hatt alt av komponenter tilgjengelig (3D printer), men vi fikk til det som var målet med opppgaven. 
+Gruppeprosessen har vært utfordrende for alle. Flere medlemmer i gruppen har arbeid i tillegg til studiene, og vi har også hatt tilfeller av sykdom, hvor det har vært frafall på møter. Dette er utfordringer vi har vært forberedt på, og vi har derfor tatt i bruk alternative løsninger til gruppemøter, mer spesifikt digitale gruppemøter via Discord. 
+Selv om det har vært mye stress med andre fag så har vi alltid prøvd å finne tid til å jobbe med dette faget. 
+
+Vi har hatt god stemning i gruppen, og selv om det har vært noe nervøst og anspent dersom vi har vært bak skjema, har det aldri endt opp med negative effekter på moralen eller stemningen. 
+ 
+
+Alt i alt så synes vi dette faget har vært veldig spennende og vi er fornøyd med det vi har oppnådd.
 
 
 
