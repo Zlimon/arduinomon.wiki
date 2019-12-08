@@ -11,7 +11,6 @@ Rikt bilde er en teknikk for analyse og kartlegging av problematiske situasjoner
 
 
 
-
 | Nummer  | Brukerhistorie | Krav  | Prioritet | 
 | ------------- | ------------- | ------------- | ------------- | 
 | 1  | Som en spiller, ønsker jeg å kunne fange Pokèmon ved å bevege på “Pokèballen”  | Aktivere generering og lagringsprosessen av Pokèmon ved bruk av et akselerometer. | Must | 
@@ -19,5 +18,13 @@ Rikt bilde er en teknikk for analyse og kartlegging av problematiske situasjoner
 | 3  | Som en spiller ønsker jeg å kunne se hvilke potensielle Pokèmon som kan bli fanget (Pokedex).  | På webapplikasjonen bør det være en oversikt over alle Pokèmon som eksisterer. Sortering av generasjon burde være mulig.  | Should  | 
 | 4  | Som en spiller ønsker jeg å kunne få en form for signal/feedback når jeg har klart å fange en pokèmon.  | Implementere en lysdiode, liten høyttaler eller motor som aktiveres når en pokèmon har blitt fanget.  | Could  | 
 | 5  | Som en spiller, ønsker jeg å ha en mobil applikasjon for å ha oversikt over all informasjon relevant for spillet. (Typ hva som kan fanges der jeg er, hvilke pokèmon jeg har). | Lage en app som kan vise informasjon om spillet og brukeren. | Could  |
-| 6  | Som en spiller, ønsker jeg å kunne fange pokèmon typer som er basert på geografisk biome.  | Bruke GPS til å hente geografisk informasjon om hvor brukeren er for å bestemme hvilken pokèmontype som skal genereres.  | Could  |
-| 7 | Som en spiller ønsker jeg å kunne bytte Pokèmon med andre spillere.  | Implementere en funksjon som lar brukere gi bort og bytte fangede pokèmon. | Could  | 
+
+
+
+
+| Nummer  | Krav  | Prioritet | 
+| ------------- | ------------- | ------------- | 
+| 6  | 
+Bruke et rammeverk som er laget for Arduino der hvor vi har mulighet til å styre arduino på flere plattformer. | Must | 
+| 2  | Implementere et system for å fleksibelt endre parametre brukt i oppsettet for en Arduino. For eksempel gjennom et admin panel kan man endre hvor aksesspunktet på API’et er, istedenfor å manuelt skrive inn hostnamet til serveren API’et ligger på i selve konfigurasjonsfilen til Arduino’en. | Should  | 
+| 3  | Som en spiller ønsker jeg å kunne se hvilke potensielle Pokèmon som kan bli fanget (Pokedex).  | Should | 
