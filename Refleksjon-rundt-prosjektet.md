@@ -16,6 +16,8 @@ Deretter hadde vi en del trøbbel med HTTP 400. Denne er ganske enkel å forstå
 
 ![](https://i.imgur.com/aWn4F65.png)
 
+_Utklipp av feilmelding HTTP 400_
+
 Etter å ha klart å sette opp ett riktig HTTP request (med SSL) klarte vi å kommunisere med PokéAPI. Men på grunn av de tekniske begrensingene med Arduino i forhold til minne, så viser det seg at Arduino ikke klarer å innhente så mye data som PokéAPI responderer med. Alt ettersom hvilket aksesspunkt vi prøver å «requeste», så returnerer PokéAPI med for mye data for det aksesspunktet vi trenger, og Arduinoen rebooter av seg selv som en naturlig respons til overflødig minne. Dette medførte til at vi måtte ta et valg mellom to alternativer: enten «scrape» all data fra PokéAPI og lagre i en database, eller lage et egendefinert API som «speiler» data fra PokéAPI. Av relativt åpenbare grunner valgte vi å lage et egendefinert API på grunn av at først og fremst så vet vi ikke nødvendigvis hvilken data vi trenger, og for det andre så hadde vi endt opp med altfor mye data for databasen dersom vi skulle hentet all data fra PokéAPI.
 
 Dette medførte til at vi måtte sette oss inn i hvordan sette opp ett API. Med den tidligere kunnskapen i PHP kunne vi allerede sette opp en webserver som hoster dette API’et. I tillegg med kunnskapen vi har fått tidligere med hvordan HTTP servere fungerer, så vet vi at vi må definere hvilken datatype som representeres på webserveren. Dette gjøres gjennom parameteret Content-Type, og er vitalt for at PHP skal forstå at det er JSON data som returneres fra PokéAPI, og ikke vanlig klartekst. Uten dette parameteret hadde ikke PHP klart å «parse» data fra API’et. I tillegg er det også viktig å definere at dette aksesspunktet har JSON data. Uten dette hadde ikke Arduino klart å dekode dataen som den henter, noe som vi fant ut av senere.
@@ -42,6 +44,8 @@ Rent teknisk vet vi ikke hvordan det ble forårsaket, men vi vet hvorfor. MySQL 
 Dette gikk smertefritt, og vi fikk kommunisert med databasen. Dette inkluderte å hente data og sende data, og ingen nye problemer oppsto. Med andre ord, vi klarer nå å fange Pokémon!
 
 ![](https://i.imgur.com/fsUohNz.png)
+
+_Utklipp av en vellykket fangst_
 
 ***
 
