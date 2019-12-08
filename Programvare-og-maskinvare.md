@@ -11,7 +11,7 @@ Maskinvare:
 * MPU-6050 (akselmorometer -og gyroskop)
 * 3D printer
 
-_Du bør ha grunnlegende forkunnskaper i programvaren vi benytter, som blant annet å installere og sette opp en webserver med PHP. Det trengs derimot ingen avanserte kunnskaper innenfor denne stacken dersom du følger vår oppskrift._
+_Du bør ha grunnlegende forkunnskaper i programvaren vi benytter, som blant annet å installere og sette opp en webserver med PHP + database. Det trengs derimot ingen avanserte kunnskaper innenfor denne stacken dersom du følger vår oppskrift._
 
 ## Arduino Uno WiFi Rev2
 En mikrokontroller med innebygget WiFi chip (ECC608). Det er fullt mulig å bruke en vanlig Arduino Uno, men da må en ESP8266 WiFi modul installeres for å kommunisere med API'et vi bruker og databasen. En fordel med WiFi chip'en vi bruker er at den har innebygget kryptering, og det behøves ikke å bruke tredjeparts biblioteker eller kode for å kryptere data som for eksempel passordet til WiFi'et du benytter, eller data som overføres til database. Støtter tre forskjellige krypteringsalgoritmer: ECC P256 (ECDH og ECDSA), SHA256, AES-GCM.
