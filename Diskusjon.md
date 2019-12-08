@@ -24,7 +24,7 @@ _Selve maskinen som kjører database serveren kan også komme under angrep, men 
 
 ## Arduino
 
-I et teoretisk case der vi har lansert et produkt basert på hva vi viser fram i dette prosjektet, så kan man ved hjelp av legitimasjon til Arduino'ene vi selger utføre ett "SQL injection" angrep. Dette kan resultere i tilgang til hele databasen, eller så kan man eventuelt slette den om motivet til angriperen er sabotasje. Dette kan utføres ved å veldig enkelt endre en linje i koden.
+I et teoretisk tilfelle der vi har lansert et produkt basert på hva vi viser fram i dette prosjektet, så kan man ved hjelp av legitimasjon til Arduino'ene vi selger utføre ett "SQL injection" angrep. Dette kan resultere i tilgang til hele databasen, eller så kan man eventuelt slette den om motivet til angriperen er sabotasje. Dette kan utføres ved å veldig enkelt endre en linje i koden.
 
 `char INSERT_DATA[] = "INSERT INTO arduinomon.catches (pokemon_id) VALUES (%d)";`
 
