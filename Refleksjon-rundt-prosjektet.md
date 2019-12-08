@@ -8,7 +8,7 @@ Etter at Arduino’en klarte å tilkoble til nettverk og registrere bevegelse m�
 
 Utfordringene startet når selve kommunikasjonen mellom Arduino’en, API’et og databasen måtte iverksettes. Til å begynne med utforsket vi muligheten å hente data direkte fra PokeAPI.
 
-Den første utfordringen vi støtte på var å sette opp en kommunikasjon mellom Arduino og PokeAPI (og hvilken som helst HTTP-server). Det resulterte bare i HTTP feilmeldinger alt ut ifra hvordan vi sendte requestet. Det første forsøket fikk vi HTTP 403 feilmelding. Etter litt undersøkelser og analysering av hvordan pakkene ble sendt til PokeAPI viste det seg at PokeAPI klarte å forstå requestet, men den nekter å autorisere oss (https://tools.ietf.org/html/rfc7231#section-6.5.3). Dette har med at PokeAPI ikke klarer å tolke Arduino’en som en «gyldig» klient.
+Den første utfordringen vi støtte på var å sette opp en kommunikasjon mellom Arduino og PokeAPI (og hvilken som helst HTTP-server). Det resulterte bare i HTTP feilmeldinger alt ut ifra hvordan vi sendte requestet. Det første forsøket fikk vi HTTP 403 feilmelding. Etter litt undersøkelser og analysering av hvordan pakkene ble sendt til PokeAPI viste det seg at PokeAPI klarte å forstå requestet, men den nekter å autorisere oss (Ref. https://tools.ietf.org/html/rfc7231#section-6.5.3). Dette har med at PokeAPI ikke klarer å tolke Arduino’en som en «gyldig» klient.
 
 En enkel løsning på dette var å putte inn en parameter brukt i HTTP requests kalt User-Agent. Kort fortalt tillater User-Agent parameteren serveren som mottar HTTP requestet å identifisere klienten. Vi mistenker at dette er for å styrke forsvaret mot potensielle DDOS angrep.
 
