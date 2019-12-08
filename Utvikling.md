@@ -39,4 +39,4 @@ Andre tester innebærer også at vi måtte teste kommunikasjon mellom Arduinoen 
 
 **Referanser**
 
-Mulligan, Jessica & Bridgette Patrovsky (2003). Developing online games. United States, New jersey: Pearson Professional Education.
+Mulligan, Jessica & Patrovsky, Bridgette. (2003). Developing online games. United States, New jersey: Pearson Professional Education.
