@@ -52,7 +52,7 @@ Vil i tillegg kunne beskrive hva systemet ikke skal gjøre
 | 5  | Som en spiller, ønsker jeg å ha en mobil applikasjon for å ha oversikt over all informasjon relevant for spillet. (Typ hva som kan fanges der jeg er, hvilke pokèmon jeg har). | Lage en app som kan vise informasjon om spillet og brukeren. | Could  |
 
 
-### Ikke ikke-funksjonelle  krav
+### Ikke-funksjonelle  krav
 
 Ikke-funksjonelle krav går ut på hvordan Arduinomon skal implementere de funksjonelle kravene. Mer spesifikt så er det de tekniske avgjørelsene som ikke påvirker funksjonaliteten som brukeren oppfatter. 
 
