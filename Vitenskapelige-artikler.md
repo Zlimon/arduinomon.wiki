@@ -36,7 +36,7 @@ Mer spesifikk så ville vi finne ut hva Pokemon Go spillere liker mest med spill
 
 
 
-Det mest interessante faktumet om Pokemon Go- spillerbasen er at det er et bredt tradisjonelt spillpublikum. Vi så på hvilke spillere som spiller mest Pokemon Go, og resultatene var ganske overraskende (se på statistikken). I denne statisktikken har Pokemon blitt sammenliknet med andre spill. Mens det mest populære aspektet ved Pokemon GO var hvor enkelt det var å spille spillet(31%), var de andre mest likte funksjonene muligheten til å streife rundt og utforske (25%) og konkurranseevnen spillet har (20%) var ganske midt i mellom. Utifra denne statisktikken kan vi for eksempel bruke hva spillerne liker mest med Pokemon Go og komme med nye ideer. Det er selfølgelig spart til framtidg innovsjon av spillet og ikke noe vi fokuserer på. 
+Det mest interessante faktumet om Pokemon Go- spillerbasen er at det er et bredt tradisjonelt spillpublikum. Vi så på hvilke spillere som spiller mest Pokemon Go, og resultatene var ganske overraskende (se på statistikken). I denne statisktikken har Pokemon blitt sammenliknet med andre spill. Mens det mest populære aspektet ved Pokemon GO var hvor enkelt det var å spille spillet(31%), var de andre mest likte funksjonene muligheten til å streife rundt og utforske (25%) og konkurranseevnen spillet har (20%). Utifra denne statisktikken kan vi for eksempel bruke hva spillerne liker mest med Pokemon Go og komme med nye ideer. Det er selfølgelig spart til framtidg innovsjon av spillet og ikke noe vi fokuserer på. 
 
 ![Funn av data](https://github.com/Zlimon/Arduinomon/blob/master/naw.png)
 
