@@ -36,8 +36,8 @@ Mer spesifikk så ville vi finne ut hva Pokemon Go spillere liker mest med spill
 
 Det mest interessante faktumet om Pokemon Go- spillerbasen er at det ser ut til å være et bredt tradisjonelt spillpublikum. Vi så på hvilke spillere som spiller mest Pokemon Go, og resultatene var ganske overraskende (se på statistikken). Pokemon Gos popularitet er basert på en sammensmelting av interesser mellom det generelle mobilpublikummet og preferansene til dens hard core fanbase. Mens det mest populære aspektet ved Pokemon GO var hvor enkelt det var å spille spillet(31%), var de andre mest likte funksjonene muligheten til å streife rundt og utforske (25%) og konkurranseevnen spillet har (20%).
 
-![Newzoo dataset ](naw.png)
 
+naw.png
 
 
 
