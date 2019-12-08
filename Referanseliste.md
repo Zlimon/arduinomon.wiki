@@ -1,5 +1,3 @@
-**Kilder**
-
 * Mulligan, Jessica & Patrovsky, Bridgette. (2003). Developing online games. United States, New jersey: Pearson Professional Education.
 
 * [Going Forward with Pokemon Go](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6262652/)
