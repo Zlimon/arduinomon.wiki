@@ -12,31 +12,31 @@ Rikt bilde er en teknikk for analyse og kartlegging av problematiske situasjoner
 ### Rikt bilde nr. 1:
 Bildet under viser hvordan hele konseptet med pokeballen fungerer. Spilleren kaster pokeballen på en Pokemon. For at kastet  skal blir gjenkjent så sender Arduinoen data til databasen. Når dataen er gjenkjent så er det om å vente på å finne ut om den var et godkjent kast eller ikke. Hvis den blir godkjent så  benytter Arduinoen data hentet fra API'et, "kalkulere" resultatet fra API'et og sende viss data (Pokémon ID) til databasen.
 
-##Rikt bilde nr. 2: 
+### Rikt bilde nr. 2: 
 Det rike bildet under viser når en spiller vil finne ut hvordan man kan få sett hva man har fanget. 
 
 
-##Brukerscenarioer 
+## Brukerscenarioer 
 For å vise hvordan brukeren vil interagere med ulike lag i implementasjonen har vi valgt å bruke brukerscenarioer. Brukerscenarioer er historien om hvordan våres målgrupper opptrer. Altså visuelle tankeøvelser som viser hvordan brukeren vil samhandle med alle elementene i implementeringen. Før vi begynte å lage bruker scenarioene satte vi oss en realistisk mål for brukeren som tar i bruk Arduinoen. Videre prøvde finne ut hvordan vår persona oppfører seg og vite hva vår persona har tilgang til. 
 
-##Brukeren finner ut om Pokemon er fanget eller ikke
+### Brukeren finner ut om Pokemon er fanget eller ikke
 
 Sett fra brukerens perspektiv, hvordan brukeren forholder seg til Arduino og resultater på web applikasjonen. 
 
 Sett fra systemets perspektiv, hvordan de forskjellige komponentene samarbeider.
 
-##Bruker finner hva slags Pokemon er fanget
+### Bruker finner hva slags Pokemon er fanget
 
 Sett fra brukerens perspektiv så bruker brukeren webapplikasjon til å se på resultatet.
 
 Sett fra systemets perspektiv, ved hjelp av wifi på arduinoen så kan man få sendt data til databasen for så og oppdatere webapplikasjonen. 
 
-##Brukerhistorier 
+## Brukerhistorier 
 
 Etter å ha analysert de rike bildene og design av bruker scenarioene, haget vi brukerhistorier for å utvide forståelsen av det vi har laget. Som sagt så har vi brukt MoSCoW’s analysemetodikk til å gjøre det. MoScoW brukes til å fordele krav vi har innad brukerhistoriene til fire kategorier for å se på verdien på hver av kravene og rangere disse. I Moscow's metodikk rangerer brukerhistoriene etter Must have, Should have, Could have og Won’t have. 
 Brukerhistorier som er “Must have” må bli implementert i systemet for at det skal bli brukt.  “Should have” blir tolket som brukerhistorier som bør implementeres, men som ikke er nødvendig å ha. “Could have” er brukerhistorier som kan bli implementert dersom vi har tid. “Won’t have” er brukerhistorier vi ikke vil ha med enten fordi det er for omfattende eller ikke har noe verdi til brukeren. I tillegg til å rangere historiene med MoSCoW, har vi lagt inn en nummerert rangering etter hva vi anser til å være viktigst, til mindre viktig. Vi vil bruke dette som utgangspunkt for vår utviklingsfokus.
 
-##Funksjonelle krav 
+### Funksjonelle krav 
 
 Hvilke tjenester (funksjoner)systemet skal tilby?
 Hvordan det skal reagere på ulike typer input?
@@ -52,7 +52,7 @@ Vil i tillegg kunne beskrive hva systemet ikke skal gjøre
 | 5  | Som en spiller, ønsker jeg å ha en mobil applikasjon for å ha oversikt over all informasjon relevant for spillet. (Typ hva som kan fanges der jeg er, hvilke pokèmon jeg har). | Lage en app som kan vise informasjon om spillet og brukeren. | Could  |
 
 
-##Ikke ikke-funksjonelle  krav
+### Ikke ikke-funksjonelle  krav
 
 Ikke-funksjonelle krav går ut på hvordan Arduinomon skal implementere de funksjonelle kravene. Mer spesifikt så er det de tekniske avgjørelsene som ikke påvirker funksjonaliteten som brukeren oppfatter. 
 
