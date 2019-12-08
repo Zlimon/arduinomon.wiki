@@ -1,5 +1,3 @@
-# Analyse og design 
-
 Analyse og design tar for seg hvilke funksjoner som er nødvendig og er behov for i løsningen. For å kartlegge funksjonaliteten man ser for seg har vi  brukt  brukerhistorier for å utføre dette. Det er to hovedmåter å gjøre dette på:
 1. Som en X, vil jeg at Y, slik at Z.
 2. For å unngå Z, som en X, ønsker jeg Y.
