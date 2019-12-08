@@ -3,6 +3,8 @@ _For å sette opp Arduinomon må [programvare -og maskinvare](https://github.com
 # 1. Oppsett av maskinvare
 ![](https://www.electronicshub.org/wp-content/uploads/2017/11/MPU6050-Image-Circuit-Diagram.jpg)
 
+![](https://i.imgur.com/r3qJfvj.jpg)
+
 _Tilkobling av MPU-6050 til Arduino Uno_
 
 # 2. Hent kildekode og Arduino IDE
