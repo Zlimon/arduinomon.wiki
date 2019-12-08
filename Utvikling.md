@@ -1,4 +1,4 @@
-Vi startet med å analysere hva vi selv trengte å anskaffe for å gjennomføre prosjektet, som var en Arduino Uno Wifi-rev2, kombinert med en database og en webserver for et lokalt API. APIet og databasen ble “hostet” av et av våre gruppemedlemmer. Nøkkelen til prosjektet var da selve pokeAPI som har en omfattende database om Pokemon og alt innenfor verdenen til Pokemon, og var nødvendig for all informasjon om selve Pokemonen som Arduinoen skal generere. Selve kodeutviklingen ble gjort ved hjelp av et eget open-source IDE laget for Arduino som er basert på C og C++.!
+Vi startet med å analysere hva vi måtte anskaffe for å gjennomføre prosjektet, som var en Arduino Uno Wifi-rev2, kombinert med en database og en webserver for et lokalt API. APIet og databasen ble “hostet” av et av våre gruppemedlemmer. Nøkkelen til prosjektet var da selve pokeAPI som har en omfattende database om Pokemon og alt innenfor verdenen til Pokemon, og var nødvendig for all informasjon om selve Pokemonen som Arduinoen skal generere. Selve kodeutviklingen ble gjort ved hjelp av et eget open-source IDE laget for Arduino som er basert på C og C++.!
 
 **Brukerhistorier**
 
