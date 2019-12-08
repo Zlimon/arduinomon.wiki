@@ -9,6 +9,7 @@
 * [Oppsett av Arduinomon](https://github.com/Zlimon/Arduinomon/wiki/Oppsett-av-Arduinomon)
 ***
 * [Diskusjon](https://github.com/Zlimon/Arduinomon/wiki/Diskusjon)
+* [Refleksjon rundt prosjektet](https://github.com/Zlimon/Arduinomon/wiki/Refleksjon-rundt-prosjektet)
 * [Refleksjon på gruppearbeid](https://github.com/Zlimon/Arduinomon/wiki/Refleksjon-på-gruppearbeid)
 * [Sammendrag](https://github.com/Zlimon/Arduinomon/wiki/Sammendrag)
 ***
