@@ -1,6 +1,6 @@
 [Home](https://github.com/Zlimon/Arduinomon/wiki)
 
-[Teori bak Arduinomon?](https://github.com/Zlimon/Arduinomon/wiki/Vitenskapelige-artikler)
+[Teorien bak Arduinomon](https://github.com/Zlimon/Arduinomon/wiki/Vitenskapelige-artikler)
 ***
 * [Utvikling](https://github.com/Zlimon/Arduinomon/wiki/Utvikling)
 * [Analyse og design](https://github.com/Zlimon/Arduinomon/wiki/Analyse-og-design)
