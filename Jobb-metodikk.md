@@ -1,1 +1,3 @@
 # Hva slags jobb metodikk brukte vi?
+
+Vi var veldig fokuserte på å følge scrum metodikken vi er så godt kjent me, men vi kunne med fordel også tatt i bruk, for eksempel XP; Extreme Programming som et supplement til Scrum metoden. Selv om vi i begynnelsen brukte scrum så bestemte vi oss til slutt å gå bort fra det og følge vår egen jobbmetodikk som passet oss alle. Og siden det ikke var så veldig mye å programmere, synes vi at det var greit nok at han som hadde mest erfaring med det tok seg av det. Men vi kan alle si oss enige at vi jobbet hardt med å få de forskjellige komponentene til å fungere i den praksiske delen. 
