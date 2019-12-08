@@ -10,10 +10,10 @@ Rikt bilde er en teknikk for analyse og kartlegging av problematiske situasjoner
 
 ### Rikt bilde nr. 1:
 Bildet under viser hvordan hele konseptet med pokeballen fungerer. Spilleren kaster pokeballen på en Pokémon. For at kastet  skal blir gjenkjent så sender Arduinoen data til databasen. Når dataen er gjenkjent så er det om å vente på å finne ut om den var et godkjent kast eller ikke. Hvis den blir godkjent så  benytter Arduinoen data hentet fra API'et, "kalkulere" resultatet fra API'et og sende viss data (Pokémon ID) til databasen.
-
+![rikt bilde 1](https://github.com/Zlimon/Arduinomon/blob/master/oas2.jpg)
 ### Rikt bilde nr. 2: 
 Det rike bildet under viser når en spiller vil finne ut hvordan man kan få sett hva slags Pokémon man har fanget. 
-
+![rikt bilde 2](https://github.com/Zlimon/Arduinomon/blob/master/oas.jpg)
 
 ## Brukerscenarioer 
 For å vise hvordan brukeren vil interagere med ulike lag i implementasjonen har vi valgt å bruke brukerscenarioer. Brukerscenarioer er historien om hvordan våres målgrupper opptrer. Altså visuelle tankeøvelser som viser hvordan brukeren vil samhandle med alle elementene i implementeringen. Før vi begynte å lage bruker scenarioene satte vi oss en realistisk mål for brukeren som tar i bruk Arduinoen. Videre prøvde finne ut hvordan vår persona oppfører seg og vite hva vår persona har tilgang til. 
