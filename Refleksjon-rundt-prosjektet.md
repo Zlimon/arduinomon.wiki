@@ -37,3 +37,10 @@ Dette var også en relativt lett prosess. Man må ha en WiFi klient for å kommu
 Rent teknisk vet vi ikke hvordan det ble forårsaket, men vi vet hvorfor. MySQL biblioteket til Arduino støtter ikke WiFi klienter som krypteres med SSL. Siden vi er nødt til å ha SSL kryptering for å kommunisere med API’et, så var eneste løsning å lage en egen klient for MySQL.
 
 Dette gikk smertefritt, og vi fikk kommunisert med databasen. Dette inkluderte å hente data og sende data, og ingen nye problemer oppsto.
+
+***
+
+I etterkant av prosjektet så viste det seg at TDD var en passende utviklingsmetode i forhold til hvordan prosjektet ble gjennomført. Om vi skulle gjort prosjektet på nytt så ville vi planlagt det litt forskjellig, og antakelig tatt i bruk SCRUM. Med det vi har lært så kunne vi gjennomført prosjektet på en måte som lar oss ende opp med mer omfattende funksjonalitet. Som å ha en mobilapplikasjon som brukergrensesnitt. Og da hadde det vært svært passende å ta i bruk SCRUM, ettersom det hadde vært flere deler av prosjektet som vi kunne arbeidet på samtidig, for å ha en mer koordinert utvikling.
+
+Vi har fått mer erfaring og kunnskap innen spillutvikling som følge av prosjektet. Spilleavhengighet er reell tilstand og har blitt klassifisert som en psykisk lidelse. Dermed er det vårt ansvar som spillutviklere å designe spillet vårt på en måte som kan bidra til å begrense hvor utsatte spillerne våre kan være i forhold til spillavhengighet, samtidig som at det ikke går utover opplevelsen til en gjennomsnittlig spiller som ikke har dette problemet. Det er dermed noe vi tar med oss videre. Vi har også blitt flinkere på å tenke sikkerhet når det gjelder software. Ikke bare i forhold til angripere som ønsker å stjele verdifull informasjon som de kan tjene penger på, men også innenfor en situasjon der en gjennomsnittlig spiller som bare vil ha et lite fortrinn.
+
