@@ -14,7 +14,7 @@ Rikt bilde er en teknikk for analyse og kartlegging av problematiske situasjoner
 Bildet under viser hvordan hele konseptet med pokeballen fungerer. Spilleren kaster pokeballen på en Pokemon. For at kastet  skal blir gjenkjent så sender Arduinoen data til databasen. Når dataen er gjenkjent så er det om å vente på å finne ut om den var et godkjent kast eller ikke. Hvis den blir godkjent så  benytter Arduinoen data hentet fra API'et, "kalkulere" resultatet fra API'et og sende viss data (Pokémon ID) til databasen.
 
 ### Rikt bilde nr. 2: 
-Det rike bildet under viser når en spiller vil finne ut hvordan man kan få sett hva man har fanget. 
+Det rike bildet under viser når en spiller vil finne ut hvordan man kan få sett hva skalgs Pokemon man har fanget. 
 
 
 ## Brukerscenarioer 
@@ -34,14 +34,14 @@ Sett fra systemets perspektiv, ved hjelp av wifi på arduinoen så kan man få s
 
 ## Brukerhistorier 
 
-Etter å ha analysert de rike bildene og design av bruker scenarioene, haget vi brukerhistorier for å utvide forståelsen av det vi har laget. Som sagt så har vi brukt MoSCoW’s analysemetodikk til å gjøre det. MoScoW brukes til å fordele krav vi har innad brukerhistoriene til fire kategorier for å se på verdien på hver av kravene og rangere disse. I Moscow's metodikk rangerer brukerhistoriene etter Must have, Should have, Could have og Won’t have. 
+Etter å ha analysert de rike bildene og design av bruker scenarioene, laget vi brukerhistorier for å utvide forståelsen av det vi har laget. Som sagt så har vi brukt MoSCoW’s analysemetodikk til å gjøre det. MoScoW brukes til å fordele krav vi har innad brukerhistoriene til fire kategorier for å se på verdien på hver av kravene og rangere disse. I Moscow's metodikk rangerer brukerhistoriene etter Must have, Should have, Could have og Won’t have. 
 Brukerhistorier som er “Must have” må bli implementert i systemet for at det skal bli brukt.  “Should have” blir tolket som brukerhistorier som bør implementeres, men som ikke er nødvendig å ha. “Could have” er brukerhistorier som kan bli implementert dersom vi har tid. “Won’t have” er brukerhistorier vi ikke vil ha med enten fordi det er for omfattende eller ikke har noe verdi til brukeren. I tillegg til å rangere historiene med MoSCoW, har vi lagt inn en nummerert rangering etter hva vi anser til å være viktigst, til mindre viktig. Vi vil bruke dette som utgangspunkt for vår utviklingsfokus.
 
 ### Funksjonelle krav 
 
 Hvilke tjenester (funksjoner)systemet skal tilby?
 Hvordan det skal reagere på ulike typer input?
-Vil i tillegg kunne beskrive hva systemet ikke skal gjøre
+Vil i tillegg kunne beskrive hva systemet ikke skal gjøre.
 
 
 | Nummer  | Brukerhistorie | Krav  | Prioritet | 
@@ -55,7 +55,7 @@ Vil i tillegg kunne beskrive hva systemet ikke skal gjøre
 
 ### Ikke-funksjonelle  krav
 
-Ikke-funksjonelle krav går ut på hvordan Arduinomon skal implementere de funksjonelle kravene. Mer spesifikt så er det de tekniske avgjørelsene som ikke påvirker funksjonaliteten som brukeren oppfatter. 
+Ikke-funksjonelle krav går ut på hvordan vi skal implementere de funksjonelle kravene. Mer spesifikt så er det de tekniske avgjørelsene som ikke påvirker funksjonaliteten som brukeren oppfatter. 
 
 
 | Nummer  | Krav  | Prioritet | 
