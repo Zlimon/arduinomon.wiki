@@ -1,0 +1,1 @@
+## Hva har vi oppnådd gjennom denne rapporten?
