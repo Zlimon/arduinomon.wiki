@@ -1,13 +1,13 @@
 ## Litteratur 
 
-For å finne ut mer om hvordan Pokémon Go spillet har utviklet seg gjennom årene, har vi aller først funnet litteratur som viser til hvordan konseptet med Pokéballen har endret spillverden. Deretter har vi referert til generelle artikler og litteratur om dette interessante temaet. Vi har brukt Google Scolar til å finne forskning på hvordan Pokémon Go kan hjelpe oss med å forstå hva slags positive og negative utfordringer vi har ovenfor oss. Og blant annet finne ut hvordan dets innvirkning på fysisk og mentalt helse er, samt noen dokumenterte farer og distraksjoner rundt Pokémon Go. 
+For å finne ut mer om hvordan Pokémon Go spillet har utviklet seg gjennom årene, har vi aller først funnet litteratur som viser til hvordan konseptet med Pokéballen har endret spillverden. Deretter har vi referert til generelle artikler og litteratur om dette interessante temaet. Vi har brukt Google Scolar til å finne forskning på hvordan Pokémon Go kan hjelpe oss med å forstå hva slags positive og negative utfordringer vi har ovenfor oss og finne ut hvordan dets innvirkning på fysisk og mentalt helse er, samt noen dokumenterte farer og distraksjoner rundt Pokémon Go. 
 
 
 ## Pokémons Utviklingshistorie 
 
-Vi kan kanskje ikke re utvikle den populariteten Pokémon Go fikk i 2016 da den kom ut. Men siden den tiden har Pokémon Go endret seg mye, spillet har blant annet fått inn trading og pvp kamp og nye eventer. Nå sier produkt manageren Matt Slemon at Pokémon har oppnådd sitt visjon. De har ikke tenkt å innovere mer enn det de allerede har gjort med Pokémon Go, i stedet vil de heller fokusere på finne nye måter å gjøre spillet bedre i real- world gaming. 
+Vi kan kanskje ikke re-utvikle den populariteten Pokémon Go fikk i 2016 da den kom ut, men siden den tiden har Pokémon Go endret seg mye. Spillet har blant annet fått inn trading og pvp kamp og nye eventer. Nå sier produkt manageren Matt Slemon at Pokémon har oppnådd sitt visjon. De har ikke tenkt å innovere mer enn det de allerede har gjort med Pokémon Go, i stedet vil de heller fokusere på finne nye måter å gjøre spillet bedre i real- world gaming. 
 
-Niantic som produserer Pokémon Go vil nå sette mer fokus på å bruke AR og deres expertise for å utforske nye typer funksjonalitet i Pokémon Go. Samtidig som de føler de at de har nådd det løftet de lovte for spillerne så vil de forbedre måter spillere kan konkurrere mer effektivt og gjøre det lettere for dem å finne motstandere[Going forward with Pokémon Go](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6262652/). 
+Niantic som produserer Pokémon Go vil nå sette mer fokus på å bruke AR og deres expertise til å utforske nye typer funksjonalitet i Pokémon Go. Samtidig som de føler de at de har nådd det løftet de lovte for spillerne så vil de også forbedre måter spillere kan konkurrere mer effektivt og gjøre det lettere for dem å finne motstandere[Going forward with Pokémon Go](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6262652/). 
 
 ## Pokémon Go forskning 
 
