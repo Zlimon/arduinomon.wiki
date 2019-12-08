@@ -53,7 +53,10 @@ Vil i tillegg kunne beskrive hva systemet ikke skal gjøre.
 | 4  | Som en spiller ønsker jeg å kunne få en form for signal/feedback når jeg har klart å fange en Pokémon.  | Implementere en lysdiode, liten høyttaler eller motor som aktiveres når en Pokémon har blitt fanget.  | Could  | Ikke implementert |
 | 5  | Som en spiller, ønsker jeg å ha en mobil applikasjon for å ha oversikt over all informasjon relevant for spillet. (Typ hva som kan fanges der jeg er, hvilke Pokémon jeg har). | Lage en app som kan vise informasjon om spillet og brukeren. | Could  | Ikke implementert |
 | 6  | Som en spiller, ønsker jeg å kunne fange Pokémon typer som er basert på geografisk biome.  | Bruke GPS til å hente geografisk informasjon om hvor brukeren er for å bestemme hvilken Pokémontype som skal genereres.  | Could  | Ikke implementert |
-| 7 | Som en spiller ønsker jeg å kunne bytte Pokémon med andre spillere.  | Implementere en funksjon som lar brukere gi bort og bytte fangede Pokémon. | Could  | Ikke implementert | |
+| 7 | Som en spiller ønsker jeg å kunne bytte Pokémon med andre spillere.  | Implementere en funksjon som lar brukere gi bort og bytte fangede Pokémon. | Could  | Ikke implementert |
+| 8 | Som en spiller, ønsker jeg å ha en mild grad av sjansespill i spillet i form av “shiny” Pokemon. | En shiny Pokemon er en unik og sjelden variant av en Pokemon med andre farger enn de “vanlige” Gjennom å ha en veldig liten sjanse for å generere en shiny Pokemon, vil spiller oppnå et dopamin rush. | Could  | Ikke implementert |
+| 9 | Som en spiller, ønsker jeg å betale (med ekte penger) for større sjanse å finne sjeldne og/eller shiny Pokemon.  | Gjennom en betalingsplattform kan en bruker betale for lettere tilgang / større sjanse for sjeldne Pokemon. | Won’t  | Ikke implementert |
+| 10 | Som en spiller, ønsker jeg å betale (med ekte penger) for å lettere fange Pokemon.  | Gjennom en betalingsplattform kan en bruker betale for “lettere” gameplay. | Won’t  | Ikke implementert |
 
 ### Ikke-funksjonelle  krav
 
