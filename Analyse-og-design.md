@@ -35,7 +35,7 @@ Sett fra brukerens perspektiv så bruker brukeren webapplikasjon til å se på r
 ![](https://i.imgur.com/svPKHKQ.png)
 
 
-Sett fra systemets perspektiv, ved hjelp av wifi på arduinoen så kan man få sendt data til databasen for så og oppdatere webapplikasjonen. 
+Sett fra systemets perspektiv, ved hjelp av wifi på arduinoen så kan man få sendt data til databasen for så å oppdatere webapplikasjonen. 
 
 ![](https://i.imgur.com/6jkIdTI.png)
 
@@ -46,9 +46,9 @@ Brukerhistorier som er “Must have” må bli implementert i systemet for at de
 
 ### Funksjonelle krav 
 
-Hvilke tjenester (funksjoner)systemet skal tilby?
-Hvordan det skal reagere på ulike typer input?
-Vil i tillegg kunne beskrive hva systemet ikke skal gjøre.
+- Hvilke tjenester (funksjoner)systemet skal tilby?
+- Hvordan det skal reagere på ulike typer input?
+- Funksjonelle krav vil i tillegg kunne beskrive hva systemet ikke skal gjøre.
 
 | Nummer  | Brukerhistorie | Krav  | Prioritet | Implementert/Ikke implementert |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -81,7 +81,7 @@ Brukerhistorie 10 var også klassifisert som won't. Og i likhet med brukerhistor
 
 ### Ikke-funksjonelle  krav
 
-Ikke-funksjonelle krav går ut på hvordan vi skal implementere de funksjonelle kravene. Mer spesifikt så er det de tekniske avgjørelsene som ikke påvirker funksjonaliteten som brukeren oppfatter. 
+Ikke-funksjonelle krav går ut på hvordan vi skal implementere de funksjonelle kravene. Mer spesifikk så er det de tekniske avgjørelsene som ikke påvirker funksjonaliteten som brukeren oppfatter. 
 
 
 | Nummer  | Krav  | Prioritet | 
