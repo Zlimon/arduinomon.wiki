@@ -26,11 +26,3 @@ I et teoretisk case der vi har lansert et produkt basert på hva vi viser fram i
 ![](https://lh5.googleusercontent.com/xXpGo5BVqFO0dg28rnpAGt_rq_xKuktYFLNDkXTmMpxDJpDQXR7ayCWP87iOENawWNGP-pQ_LT-EEZWQFlicArx47CPoGh421UxRKifZ2PzN_oEg2LpSkq6X6WY_L5x52tVZ1eWI)
 
 Om vi sletter det etter = tegnet, og skriver:  “DROP DATABASE arduinomon”; så har vi da slettet databasen, i hvert fall inntil den blir gjenopprettet.
-
-
-***
-
-
-Vi har fått mer erfaring og kunnskap innen spillutvikling som følge av denne diskusjonen. Spillavhengighet er reell tilstand og har blitt klassifisert som en pyskisk lidelse. Dermed er det vårt ansvar som spillutviklere å designe spillet vårt på en måte som kan bidra til å begrense hvor utsatte spillerene våre kan være i forhold til spillavhengighet, samtidig som at det ikke går utover opplevelsen til en gjennomsnittlig spiller som ikke har dette problemet. Det er dermed noe vi tar med oss videre.
-
-Vi har også blitt flinkere på å tenke sikkerhet når det gjelder software. Ikke bare i forhold til angripere som ønsker å stjele verdifull informasjon som de kan tjene penger på, men også innenfor en gjennomsnittling spiller som bare vil ha et lite fortrinn.
